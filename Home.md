@@ -1,4 +1,15 @@
 Welcome to the Teddie-Script-lib 
 :D!
-* New Teddie
-* New teddie
+
+
+***
+
+All lib in one link:D
+
+Page added
+
+> Discord - Teddie71
+> Script
+
+***
+Thank you 
